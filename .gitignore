@@ -1,0 +1,76 @@
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# ===========================
+# Model Files (DO NOT UPLOAD)
+# ===========================
+models/*.keras
+models/*.h5
+models/*.hdf5
+models/*.pb
+models/*.onnx
+models/*.tflite
+models/*.pt
+models/*.pth
+models/*.ckpt
+
+# ===========================
+# Dataset (Optional)
+# Uncomment if you don't want
+# to upload the dataset
+# ===========================
+#dataset/
+
+# ===========================
+# Logs
+# ===========================
+*.log
+
+# ===========================
+# Temporary Files
+# ===========================
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# ===========================
+# Environment Variables
+# ===========================
+.env
+
+# ===========================
+# Build Files
+# ===========================
+build/
+dist/
+*.egg-info/
+
+# ===========================
+# TensorBoard
+# ===========================
+logs/
+runs/
+
+# ===========================
+# Cache
+# ===========================
+.cache/
