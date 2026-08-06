@@ -1,4 +1,4 @@
-# 🩺 Skin Disease Detection AI
+# Skin Disease Detector
 
 An AI-powered skin disease detection system that uses **deep learning** and **computer vision** to classify skin diseases from images. The project is designed to support early screening and AI research by providing fast and reliable predictions. **This tool is intended for educational and research purposes only and should not be used as a substitute for professional medical diagnosis.**
 
@@ -48,7 +48,7 @@ Skin-Disease-Detection-AI/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/balanarayanaa-k/Skin-Disease-Detection-AI.git
+git clone https://github.com/amitahmsv16/Skin-Disease-Detector.git
 ```
 
 2. Navigate to the project folder:
